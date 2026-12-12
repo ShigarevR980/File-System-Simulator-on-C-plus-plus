@@ -1,0 +1,7 @@
+/.idea/
+/cmake-build-*/
+/build/
+/googletest/
+/filesystem.dat
+/filesystem.dat.tmp.*/
+/*.docx
