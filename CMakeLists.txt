@@ -16,18 +16,21 @@ else()
 endif()
 
 add_executable(FileSystem
-        main.cpp
-        Nodes.cpp
-        FileSystem.cpp
-        FileSystemStorage.cpp
-        Console.cpp
+        src/main.cpp
+        src/Nodes.cpp
+        src/FileSystem.cpp
+        src/FileSystemStorage.cpp
+        src/Console.cpp
 )
+target_include_directories(FileSystem PRIVATE include)
+
 add_executable(FileSystem_tests
-        Nodes.cpp
-        FileSystem.cpp
-        FileSystemStorage.cpp
-        Console.cpp
-        g_tests.cpp
+        src/Nodes.cpp
+        src/FileSystem.cpp
+        src/FileSystemStorage.cpp
+        src/Console.cpp
+        tests/g_tests.cpp
 )
+target_include_directories(FileSystem_tests PRIVATE include)
 target_link_libraries(FileSystem_tests PRIVATE GTest::gtest_main)
 
